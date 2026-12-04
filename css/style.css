@@ -524,7 +524,8 @@ html:not(.gl) .video-bg{background:linear-gradient(165deg, var(--blue) 0%, var(-
 .vo-price span:last-child{font-size:13px; font-weight:700; color:#cfe2ff}
 .video-offer p{font-size:15px; color:#e3efff}
 .video-offer p b{color:#fff; background:linear-gradient(transparent 62%, rgba(63,208,240,.45) 62%)}
-@media (max-width:760px){.video-offer{grid-template-columns:1fr; padding:22px 22px}}
+.vo-btns{display:flex; flex-wrap:wrap; justify-content:flex-end; gap:12px 16px}
+@media (max-width:760px){.video-offer{grid-template-columns:1fr; padding:22px 22px} .vo-btns{justify-content:flex-start}}
 
 /* video modal */
 .vmodal{position:fixed; inset:0; z-index:80; display:grid; place-items:center; padding:20px}
